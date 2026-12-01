@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <title>Gantry cranes and containers at a port</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0c214a"/>
+      <stop offset=".57" stop-color="#3d68a3"/>
+      <stop offset="1" stop-color="#ffb583"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#365b88"/>
+      <stop offset="1" stop-color="#122e55"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffc283" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#ffc283" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="ribs" width="8" height="20" patternUnits="userSpaceOnUse">
+      <path d="M3 2v16" stroke="#0a1f4d" stroke-opacity=".32" stroke-width="1.6"/>
+    </pattern>
+    <g id="box">
+      <path d="M0 6 13 0h82L82 6z" fill="currentColor" fill-opacity=".72"/>
+      <path d="M82 6 95 0v20l-13 6z" fill="currentColor" fill-opacity=".65"/>
+      <rect y="6" width="82" height="20" fill="currentColor"/>
+      <rect x="2" y="7" width="78" height="17" fill="url(#ribs)" stroke="#e6eef5" stroke-opacity=".23"/>
+    </g>
+    <g id="crane" fill="none" stroke="currentColor" stroke-linejoin="round">
+      <path d="M1 135V15h12l33 49v71M6 135h7m19 0h21M0 135h-6m25-1V65L7 46m29 87V73L13 36m-12 40h17m0-9h20" stroke-width="4"/>
+      <path d="M-42 52 143 24l-3 8L-40 60zM6 17l137 7M6 19l-48 33m1 5 12-8 11 5 14-9 11 5 14-9 10 6 12-9 11 6 14-10 11 6 13-9 11 5 14-9 9 5 14-7" stroke-width="2"/>
+      <path d="M114 31v62h14m-12 0v9h10v-9" stroke-width="1.4"/>
+    </g>
+  </defs>
+  <rect width="640" height="420" fill="url(#sky)"/>
+  <ellipse cx="466" cy="233" rx="241" ry="126" fill="url(#glow)"/>
+  <circle cx="478" cy="206" r="35" fill="#ffd4a2" opacity=".85"/>
+  <g stroke="#d1d9e9" stroke-opacity=".28" fill="none">
+    <path d="M325 115h243m-193 13h246M36 161h193m183 27h200m-254 26h249M14 204h109" stroke-width="1.4"/>
+  </g>
+  <path d="M0 260h640v160H0z" fill="url(#water)"/>
+  <path d="M0 255h38v-6h23v-4h51v10h44v5h106v5H0zm549 9v-9h12v-8h9v-14h5v14h14v-10h11v11h18v-12h16v19h6v9z" fill="#1d3c63"/>
+  <path d="M444 274h111m-95 8h68m-112 9h155m-67 9h52m-132 12h146m-114 9h66m-93 18h133m-61 11h33" stroke="#ffbd8b" stroke-opacity=".48" stroke-width="2" stroke-linecap="round"/>
+  <path d="M0 300h359l95 16-63 104H0z" fill="#122d54"/>
+  <path d="M0 304h359l91 14-5 9-85-12H0z" fill="#6680a4"/>
+  <path d="M0 389h390m-384-13h382m-378-19h372m-272-43-32 106m181-102-18 102" stroke="#87a0bf" stroke-width="1.4" stroke-opacity=".35"/>
+  <use href="#crane" color="#1d365d" transform="translate(250 157) scale(1.13)"/>
+  <use href="#crane" color="#132a51" transform="translate(75 111) scale(1.48)"/>
+  <path d="M64 186l220-34 8-6" stroke="#e59369" stroke-opacity=".82" stroke-width="1.7" fill="none"/>
+  <g>
+    <use href="#box" x="25" y="355" color="#496f9b"/>
+    <use href="#box" x="109" y="355" color="#d66b37"/>
+    <use href="#box" x="193" y="355" color="#7499ba"/>
+    <use href="#box" x="277" y="355" color="#c65832"/>
+    <use href="#box" x="56" y="333" color="#eb7841"/>
+    <use href="#box" x="140" y="333" color="#566f91"/>
+    <use href="#box" x="224" y="333" color="#de7749"/>
+    <use href="#box" x="72" y="311" color="#899fb6"/>
+    <use href="#box" x="156" y="311" color="#d36744"/>
+    <use href="#box" x="96" y="289" color="#cb6030"/>
+  </g>
+  <path d="M2 392h385m48-46h205m-220 40h220m-218 12h94m36 0h71" stroke="#7196bb" stroke-width="1" stroke-opacity=".38"/>
+</svg>

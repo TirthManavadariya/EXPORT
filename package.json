@@ -1,0 +1,10 @@
+{
+  "name": "minicera-enterprise",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node site.mjs dev",
+    "build": "node site.mjs build"
+  }
+}

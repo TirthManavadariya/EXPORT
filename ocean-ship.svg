@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="510" viewBox="0 0 720 510">
+  <title>Container ship at sea</title>
+  <defs>
+    <radialGradient id="foam">
+      <stop stop-color="#a2e8ff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#8cdbfa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wake">
+      <stop stop-color="#78d8ff" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#78d8ff" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#dcf9ff" stop-opacity=".78"/>
+    </linearGradient>
+    <linearGradient id="steel" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#edf7fe"/>
+      <stop offset=".5" stop-color="#a7c3d9"/>
+      <stop offset="1" stop-color="#6a8cac"/>
+    </linearGradient>
+    <linearGradient id="hull" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#dfe9ed"/>
+      <stop offset=".3" stop-color="#526d81"/>
+      <stop offset=".8" stop-color="#233b56"/>
+      <stop offset="1" stop-color="#dbeaf3"/>
+    </linearGradient>
+    <pattern id="cargo-rib" width="4" height="12" patternUnits="userSpaceOnUse">
+      <path d="M2 1v10" stroke="#071b35" stroke-opacity=".22"/>
+    </pattern>
+    <g id="container">
+      <rect width="36" height="12" rx="1" fill="currentColor"/>
+      <rect x="1" y="1" width="34" height="10" rx=".7" fill="url(#cargo-rib)" stroke="#f7f8fc" stroke-opacity=".30" stroke-width=".65"/>
+      <path d="M2 10.8h32" stroke="#071b35" stroke-opacity=".37" stroke-width=".8"/>
+    </g>
+    <g id="cargo-a">
+      <use href="#container" y="-39" color="#ff7328"/>
+      <use href="#container" y="-26" color="#d45722"/>
+      <use href="#container" y="-13" color="#9fbccd"/>
+      <use href="#container" color="#f19c52"/>
+      <use href="#container" y="13" color="#40688f"/>
+      <use href="#container" y="26" color="#ee6729"/>
+    </g>
+    <g id="cargo-b">
+      <use href="#container" y="-39" color="#6fb0c8"/>
+      <use href="#container" y="-26" color="#f08a46"/>
+      <use href="#container" y="-13" color="#fc7130"/>
+      <use href="#container" color="#aa4939"/>
+      <use href="#container" y="13" color="#d6dbe0"/>
+      <use href="#container" y="26" color="#669aba"/>
+    </g>
+  </defs>
+
+  <g transform="translate(384 242) rotate(-28)">
+    <ellipse cx="-135" cy="0" rx="250" ry="83" fill="url(#foam)" opacity=".64"/>
+    <ellipse cx="72" cy="0" rx="207" ry="70" fill="url(#foam)" opacity=".5"/>
+    <path d="M-382-89Q-287-65-224-42L-183-23V23l-41 19q-64 23-158 47l35-37 84-30-112 14 36-21 42-15-42-13-36-22 111 13-82-30z" fill="url(#wake)" opacity=".63"/>
+    <g fill="none" stroke="url(#wake)" stroke-linecap="round">
+      <path d="M-384-102q130 44 196 49l326-2q80 0 105 43m-627 114q130-44 196-49l326 2q80 0 105-43" stroke-width="4"/>
+      <path d="M-352-76q102 37 150 38m-143 110q94-33 143-38m-157-21q89-1 162-11m-143-26q75 3 139 16m-140 49q63-8 141-27" stroke-width="2"/>
+      <path d="M-330-113q109 41 152 43m-152 183q109-41 152-43" opacity=".46"/>
+    </g>
+    <path d="M-208-53h339c41 0 87 23 109 53-22 30-68 53-109 53h-339l-18-14v-78z" transform="translate(0 11)" fill="#07192f" opacity=".53"/>
+    <path d="M-209-51h348c40 0 80 20 105 51-25 31-65 51-105 51h-348l-17-14v-74z" fill="#ad5038" stroke="#273f56" stroke-width="2"/>
+    <path d="M-208-48h347c39 0 77 19 101 48-24 29-62 48-101 48h-347l-15-13v-70z" fill="url(#hull)" stroke="#f0f7ff" stroke-opacity=".71" stroke-width="2"/>
+    <path d="M-207-41h347c32 0 68 16 98 41-25 24-64 41-98 41H-207l-10-10v-62z" fill="#25516c" stroke="#122e47" stroke-width="2"/>
+    <path d="M150-39c42 2 71 23 87 39-24 22-61 39-87 39z" fill="#1d3a4f"/>
+    <path d="M163-31c34 7 52 19 67 31-14 12-35 25-67 31z" fill="#416578" stroke="#8ea8b8" stroke-width="1.2"/>
+    <path d="M190-17h17v34h-17m31-17h12m-53 0h27m-43-19v38" stroke="#b1c5d1" stroke-width="1.4" fill="none"/>
+    <circle cx="187" cy="-22" r="4" fill="#a4becc"/>
+    <circle cx="187" cy="22" r="4" fill="#a4becc"/>
+    <rect x="-171" y="-40" width="323" height="80" rx="2" fill="#132f48"/>
+    <g transform="translate(-170)">
+      <use href="#cargo-a"/>
+      <use href="#cargo-b" x="40"/>
+      <use href="#cargo-a" x="80" transform="scale(1 -1)"/>
+      <use href="#cargo-b" x="120"/>
+      <use href="#cargo-a" x="160"/>
+      <use href="#cargo-b" x="200" transform="scale(1 -1)"/>
+      <use href="#cargo-a" x="240"/>
+      <use href="#cargo-b" x="280"/>
+    </g>
+    <path d="M-170-44h323m-323 88h323" stroke="#bbcdd7" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <path d="M-205-40v80m-9-66v52m57-68v84m-34-86h41m-41 88h41" fill="none" stroke="#aec5d6" stroke-width="1.4"/>
+    <rect x="-200" y="-33" width="27" height="66" rx="2" fill="#4d6b83"/>
+    <rect x="-204" y="-32" width="26" height="64" rx="3" fill="url(#steel)" stroke="#123a53" stroke-width="1.7"/>
+    <path d="M-183-30v60m-13-58v56" stroke="#537893" stroke-width="2"/>
+    <path d="M-184-27v54" stroke="#173d59" stroke-width="2" stroke-dasharray="4 2"/>
+    <rect x="-209" y="-13" width="10" height="26" rx="2" fill="#d5683c" stroke="#183855" stroke-width="2"/>
+    <circle cx="-193" cy="0" r="4" fill="#f4f9fb" stroke="#234765"/>
+    <path d="M-193-14v28m-9-14h18" stroke="#15314b" stroke-width="1.5"/>
+    <circle cx="-215" cy="-29" r="2.6" fill="#ff8051"/>
+    <circle cx="-215" cy="29" r="2.6" fill="#70cbbb"/>
+  </g>
+</svg>
